@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi there, I'm Palak! 👋
 
-<!--
-**PalakSatpute31/PalakSatpute31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Turning ideas into intelligent software and responsive web experiences. 🚀
 
-Here are some ideas to get you started:
+I am a final-year Computer Engineering student at **Swaminarayan Siddhanta Institute of Technology (DBATU)** with a deep passion for building real-world solutions using **Python**, **Artificial Intelligence**, and **Frontend Web Technologies**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+From engineering a **Voice-Controlled AI Assistant with real-time Object Detection (YOLOv8 & OpenCV)** to crafting clean, user-centric web interfaces, I love bridging the gap between smart backend logic and seamless design.
+
+---
+
+### 🛠️ Tech Stack & Skills
+
+- **💻 Programming & Web:** `Python` `HTML5` `CSS3` `JavaScript`
+- **🤖 AI & Computer Vision:** `OpenCV` `YOLOv8` `Speech Recognition` `NLP`
+- **⚙️ Tools & Workflow:** `Git` `GitHub` `Problem Solving` `Rapid Prototyping`
+
+---
+
+### 🎯 Current Focus & Goals
+
+- 🔭 Currently building projects in **AI/Computer Vision** and **Responsive Web Development**
+- 🌱 Deepening my expertise in scalable software architecture and machine learning workflows
+- 💼 Actively looking for **Software Development, Frontend, or AI/ML roles and internships** where I can solve meaningful problems, learn from great teams, and build scalable products
+
+---
+
+### 📫 Let's Connect & Collaborate!
+
+- **LinkedIn:** [https://www.linkedin.com/in/palak-satpute-69948832b/]
+- **Portfolio:** [Add Your Portfolio URL]
+- **Email:** [Add Your Email Address]
+
+*Feel free to explore my repositories below and reach out if you'd like to collaborate!*
