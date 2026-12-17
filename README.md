@@ -28,6 +28,6 @@ From engineering a **Voice-Controlled AI Assistant with real-time Object Detecti
 
 - **LinkedIn:** [https://www.linkedin.com/in/palak-satpute-69948832b/]
 - **Portfolio:** [Add Your Portfolio URL]
-- **Email:** [Add Your Email Address]
+- **Email:** [satputepalak9@gmail.com]
 
 *Feel free to explore my repositories below and reach out if you'd like to collaborate!*
